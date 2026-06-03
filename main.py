@@ -14,8 +14,8 @@ if __name__ == "__main__":
     ensure_dirs()
     
     print("1. Tải và xử lý dữ liệu...")
-    x_train, y_train, x_test, y_test = get_mnist_data()
-    
+    x_train, y_train, x_test, y_test = get_cifar10_data()
+        
     # Chia validation set từ train set để GA tìm kiếm nhanh hơn
     x_train_ga = x_train[:10000]
     y_train_ga = y_train[:10000]
@@ -57,4 +57,3 @@ if __name__ == "__main__":
     # LƯU THÊM DÒNG NÀY ĐỂ XUẤT MODEL ĐÃ TRAIN XONG
     best_model.save('outputs/best_model.keras')
     print("Đã lưu toàn bộ kiến trúc và trọng số mô hình vào 'outputs/best_model.keras'")
-    

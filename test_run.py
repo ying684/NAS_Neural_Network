@@ -25,8 +25,8 @@ if __name__ == "__main__":
     model.summary()
     
     print("\n=== TEST 2: TEST HÀM FITNESS (TRAIN 1 EPOCH) ===")
-    print("Đang tải dữ liệu MNIST...")
-    x_train, y_train, x_test, y_test = get_mnist_data()
+    print("Đang tải dữ liệu CIFAR-10...")
+    x_train, y_train, x_test, y_test = get_cifar10_data()  # Dùng CIFAR-10 cho test nhanh hơn, nếu muốn dùng MNIST thì gọi get_mnist_data() thay vì get_cifar10_data()  
     
     # Lấy 1000 mẫu để test cho lẹ (không cần train hết 60000 mẫu lúc test code)
     x_train_sub, y_train_sub = x_train[:1000], y_train[:1000]
